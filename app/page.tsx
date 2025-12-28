@@ -6,6 +6,7 @@ import { Features } from "@/components/Features";
 import { HowItWorks } from "@/components/HowItWorks";
 import { Results } from "@/components/Results";
 import { Comparison } from "@/components/Comparison";
+import { Faq } from "@/components/Faq";
 import { Cta } from "@/components/Cta";
 import { TextHoverEffect } from "@/components/ui/text-hover-effect";
 import { MobileSectionNav } from "@/components/MobileSectionNav";
@@ -43,6 +44,7 @@ export default function Home() {
       <Results />
       <HowItWorks />
       <Comparison />
+      <Faq />
       <Cta />
       <MobileSectionNav />
       

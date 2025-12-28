@@ -11,6 +11,7 @@ const sections = [
   { id: "results", label: "Results" },
   { id: "how-it-works", label: "Process" },
   { id: "comparison", label: "Compare" },
+  { id: "faq", label: "FAQ" },
   { id: "cta", label: "Join" },
 ];
 
